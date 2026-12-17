@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="为智能体发放有期限的算力许可。预占配额、人工签批、执行复核与策略回放。"
+    />
+    <title>行止 · ScopeBrake</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="console.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到工作区</a>
+    <div id="shell"></div>
+    <dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <input id="upload" type="file" accept=".json,application/json" hidden />
+    <noscript>请开启 JavaScript 后使用控制台。</noscript>
+    <p id="boot">
+      正在装载本地规则… 如通过文件打开，请先在项目目录运行 <code>npm start</code>，或使用
+      <a href="https://lihuad421.github.io/scopebrake/">在线沙盒</a>。
+    </p>
+    <script type="module" src="desk.js"></script>
+  </body>
+</html>
