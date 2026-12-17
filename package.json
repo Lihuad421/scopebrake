@@ -1,0 +1,19 @@
+{
+  "name": "scopebrake",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lease-bound decisions for agent-initiated compute jobs. Local policy lab with an MCP stdio adapter.",
+  "license": "MIT",
+  "repository": "https://github.com/Lihuad421/scopebrake",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node service.js",
+    "test": "node --test",
+    "mcp": "node bridge.js",
+    "inspect": "node inspect.js",
+    "bench": "node inspect.js --bench"
+  }
+}
