@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1360" height="505" viewBox="0 0 1360 505" role="img" aria-label="行止。SB-042 已获业务签批，执行时试图换用共享集群而被拦截。原任务预占 720 GPU 分钟，没有重复扣减。">
+<defs>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7792a7" opacity=".24"/></pattern>
+<pattern id="held" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><rect width="11" height="11" fill="#ffd28c"/><rect width="6" height="11" fill="#e8ab53"/></pattern>
+</defs>
+<rect width="1360" height="505" rx="24" fill="#14232f"/>
+<rect width="1360" height="505" rx="24" fill="url(#grid)"/>
+<g font-family="Segoe UI,PingFang SC,Microsoft YaHei,sans-serif" fill="#f5fbff">
+<g transform="translate(59 57)"><rect width="47" height="47" rx="13" fill="#7af4bf"/><path d="M21 10H11v26h10M27 10h9v26h-9M24 16v14M17 23h14" fill="none" stroke="#132231" stroke-width="3.7" stroke-linejoin="round"/></g>
+<text x="124" y="93" font-size="32" font-weight="700">行止　ScopeBrake</text>
+<text x="61" y="176" font-size="18" font-weight="600" fill="#8de7c7" letter-spacing="3">AGENT COMPUTE · 01</text>
+<text x="57" y="237" font-size="43" font-weight="700">批准的是这份任务。</text>
+<text x="57" y="300" font-size="43" font-weight="700">参数变了，还能执行吗？</text>
+<text x="60" y="361" fill="#b5c7d5" font-size="19">共享配额　/　双人签批　/　执行前复核</text>
+<path d="M60 420H503" stroke="#475565"/>
+<text x="60" y="454" font-size="17" fill="#b5c7d5" letter-spacing="1">MCP stdio　 ·　SQLite　 ·　可重演账本</text>
+<g transform="translate(655 45)">
+<rect width="648" height="416" rx="19" fill="#f9fbfc"/>
+<g fill="#172730"><text x="34" y="58" font-size="26" font-weight="700">SB-042　/　Kestrel</text>
+<rect x="476" y="28" width="142" height="39" rx="8" fill="#ffebdb"/><text x="497" y="54" fill="#94411f" font-size="20" font-weight="600">变更已拦截</text>
+<path stroke="#d6dfe5" d="M32 90H616M32 302H616"/>
+<path stroke="#c9d6df" stroke-width="3" d="M50 125V268"/>
+<g font-size="19"><circle cx="50" cy="130" r="9" fill="#148662"/><text x="80" y="137">09:21　申请受控集群　·　8 GPU × 90 分钟</text>
+<circle cx="50" cy="189" r="9" fill="#148662"/><text x="80" y="196">09:23　业务签批通过，等待风险复核</text>
+<circle cx="50" cy="251" r="9" fill="#ce6344"/><text x="80" y="258" fill="#a03824" font-weight="600">09:24　执行参数改为共享集群，拒绝执行</text></g>
+<text x="34" y="344" font-size="19" fill="#516172">当前预占　720 GPU 分钟</text><text x="464" y="344" font-size="19" fill="#516172">本次扣减　0</text>
+<rect x="34" y="368" width="575" height="11" rx="5" fill="#dde6ea"/><rect x="34" y="368" width="197" height="11" rx="4" fill="url(#held)"/>
+</g></g></g>
+</svg>
